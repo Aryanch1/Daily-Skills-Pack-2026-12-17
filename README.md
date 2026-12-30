@@ -76,3 +76,5 @@ MIT License. See LICENSE.txt.
 
 Copyright (c) 2026 Aryanmouli Cherupalli
 
+
+A Claude skill by Aryanmouli Cherupalli.
